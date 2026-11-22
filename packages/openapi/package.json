@@ -20,7 +20,7 @@
     "test": "vp test",
     "check": "vp check",
     "prepublishOnly": "vp run build",
-    "clean": "node src/scripts/clean.ts"
+    "clean": "node ../../scripts/clean.mts"
   },
   "dependencies": {
     "@asteasolutions/zod-to-openapi": "catalog:",
